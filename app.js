@@ -21,7 +21,11 @@ app.use("/user",UserRouter);
 //https://localhost:3000/user
 
 
-  
+app.use(cors({
+  origin: "https://backenddat.netlify.app",
+  methods: ["GET", "POST", "PUT", "DELETE"],
+  credentials: true
+}));
 
 
 
